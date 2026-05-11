@@ -1,0 +1,14 @@
+C:\Users\HP\Downloads\WORSPACE\plus-grand-score\bin\Debug\net10.0\plus-grand-score.exe
+C:\Users\HP\Downloads\WORSPACE\plus-grand-score\bin\Debug\net10.0\plus-grand-score.deps.json
+C:\Users\HP\Downloads\WORSPACE\plus-grand-score\bin\Debug\net10.0\plus-grand-score.runtimeconfig.json
+C:\Users\HP\Downloads\WORSPACE\plus-grand-score\bin\Debug\net10.0\plus-grand-score.dll
+C:\Users\HP\Downloads\WORSPACE\plus-grand-score\bin\Debug\net10.0\plus-grand-score.pdb
+C:\Users\HP\Downloads\WORSPACE\plus-grand-score\obj\Debug\net10.0\plus-grand-score.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\WORSPACE\plus-grand-score\obj\Debug\net10.0\plus-grand-score.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\WORSPACE\plus-grand-score\obj\Debug\net10.0\plus-grand-score.AssemblyInfo.cs
+C:\Users\HP\Downloads\WORSPACE\plus-grand-score\obj\Debug\net10.0\plus-grand-score.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\WORSPACE\plus-grand-score\obj\Debug\net10.0\plus-grand-score.dll
+C:\Users\HP\Downloads\WORSPACE\plus-grand-score\obj\Debug\net10.0\refint\plus-grand-score.dll
+C:\Users\HP\Downloads\WORSPACE\plus-grand-score\obj\Debug\net10.0\plus-grand-score.pdb
+C:\Users\HP\Downloads\WORSPACE\plus-grand-score\obj\Debug\net10.0\plus-grand-score.genruntimeconfig.cache
+C:\Users\HP\Downloads\WORSPACE\plus-grand-score\obj\Debug\net10.0\ref\plus-grand-score.dll
