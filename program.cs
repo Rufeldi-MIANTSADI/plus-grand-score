@@ -1,5 +1,5 @@
 ﻿using System;
-
+  
 class Program
 {
     static void Main()
@@ -18,3 +18,4 @@ class Program
         Console.WriteLine("le score maximal est:" + max);
     }
 }
+
